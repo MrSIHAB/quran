@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Al-Quran
+Comment=A beautiful, offline-first Quran application
+Exec=quran
+Icon=${SNAP}/meta/gui/quran.png
+Terminal=false
+Type=Application
+Categories=Education;Religion;
+StartupNotify=true
